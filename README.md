@@ -1,21 +1,14 @@
+
 # ⚡ Smart Electricity Consumption Monitoring System
 
-\<p align="center">
-&#x20; \<strong>A Java-based electricity monitoring system built around Parallel and Distributed Computing concepts.\</strong>
-\</p>
+**A Java-based electricity monitoring system built around Parallel and Distributed Computing concepts.**
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java" />
-&#x20; \<img src="[https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge\&logo=apachemaven\&logoColor=white)" alt="Maven" />
-&#x20; \<img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" alt="SQLite" />
-&#x20; \<img src="[https://img.shields.io/badge/Academic_Project-PDC-blue?style=for-the-badge](https://img.shields.io/badge/Academic_Project-PDC-blue?style=for-the-badge)" alt="PDC Project" />
-\</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![PDC Project](https://img.shields.io/badge/Academic_Project-PDC-blue?style=for-the-badge)
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Ubaidraheem/Smart-Electricity-Monitoring-System](https://github.com/Ubaidraheem/Smart-Electricity-Monitoring-System)">Repository\</a>
-&#x20; •
-&#x20; \<a href="docs/Smart-Electricity-Monitoring-Report.pdf">Project Report\</a>
-\</p>
+[Repository](https://github.com/Ubaidraheem/Smart-Electricity-Monitoring-System) • [Project Report](docs/Smart-Electricity-Monitoring-Report.pdf)
 
 ---
 
@@ -29,16 +22,16 @@ It provides an environment for observing how computational tasks can be managed 
 
 ## ✨ Key Features
 
-| Module                       | Description                                                                  |
-| :--------------------------- | :--------------------------------------------------------------------------- |
-| 📊 **Overview**              | Central dashboard for accessing the system and viewing its main information. |
-| ⚡ **Live Monitor**           | Monitor electricity consumption through the application.                     |
-| 🔄 **Data Simulation**       | Generate simulated electricity-consumption data.                             |
-| 📋 **Task Management**       | Manage computational tasks within the system.                                |
-| 👷 **Workers**               | View and manage the system's worker components.                              |
-| 🚀 **Performance Lab**       | Experiment with and observe processing performance.                          |
-| 🕘 **Run History**           | Review previous execution records.                                           |
-| 📈 **Electricity Analytics** | Explore electricity-consumption data and analytics.                          |
+| Module | Description |
+| :--- | :--- |
+| 📊 **Overview** | Central dashboard for accessing the system and viewing its main information. |
+| ⚡ **Live Monitor** | Monitor electricity consumption through the application. |
+| 🔄 **Data Simulation** | Generate simulated electricity-consumption data. |
+| 📋 **Task Management** | Manage computational tasks within the system. |
+| 👷 **Workers** | View and manage the system's worker components. |
+| 🚀 **Performance Lab** | Experiment with and observe processing performance. |
+| 🕘 **Run History** | Review previous execution records. |
+| 📈 **Electricity Analytics** | Explore electricity-consumption data and analytics. |
 
 ---
 
@@ -46,35 +39,35 @@ It provides an environment for observing how computational tasks can be managed 
 
 ### 01 — Overview Dashboard
 
-
+![Overview Dashboard](screenshots/01-dashboard.png)
 
 ### 02 — Live Monitor
 
-
+![Live Monitor](screenshots/02-live-monitor.png)
 
 ### 03 — Data Simulation
 
-
+![Data Simulation](screenshots/03-data-simulation.png)
 
 ### 04 — Task Management
 
-
+![Task Management](screenshots/04-task-management.png)
 
 ### 05 — Workers
 
-
+![Workers](screenshots/05-workers.png)
 
 ### 06 — Performance Lab
 
-
+![Performance Lab](screenshots/06-performance-lab.png)
 
 ### 07 — Run History
 
-
+![Run History](screenshots/07-run-history.png)
 
 ### 08 — Electricity Analytics
 
-
+![Electricity Analytics](screenshots/08-analytics.png)
 
 ---
 
@@ -112,11 +105,11 @@ The project explores several concepts associated with Parallel and Distributed C
 
 ## 🛠️ Technology Stack
 
-| Technology   | Purpose                           |
-| :----------- | :-------------------------------- |
-| Java         | Core application development      |
+| Technology | Purpose |
+| :--- | :--- |
+| Java | Core application development |
 | Apache Maven | Project and dependency management |
-| SQLite       | Local database storage            |
+| SQLite | Local database storage |
 
 ---
 
@@ -186,7 +179,7 @@ Smart-Electricity-Monitoring-System/
 
 For a more detailed explanation of the system, its design, implementation, and academic concepts, refer to the project report.
 
-\<p align="center">   📘 \<a href="docs/Smart-Electricity-Monitoring-Report.pdf">\<strong>View Full Project Report (PDF)\</strong>\</a> \</p>
+📘 **[View Full Project Report (PDF)](docs/Smart-Electricity-Monitoring-Report.pdf)**
 
 ---
 
@@ -198,10 +191,8 @@ This project demonstrates the practical application of Java programming and comp
 
 ---
 
-\<p align="center">
-&#x20; \<strong>⚡ Smart Electricity Consumption Monitoring System\</strong>
-&#x20; \<br />
-&#x20; Built with Java.
-&#x20; \<br />\<br />
-&#x20; \<a href="[https://github.com/Ubaidraheem](https://github.com/Ubaidraheem)">GitHub Profile\</a>
-\</p>
+**⚡ Smart Electricity Consumption Monitoring System**
+
+Built with Java.
+
+[GitHub Profile](https://github.com/Ubaidraheem)
